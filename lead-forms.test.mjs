@@ -183,7 +183,7 @@ function assertFailure(h) {
   assert.equal(h.button.textContent, h.originalButton);
   assert.notEqual(h.form.dataset.sending, 'true', 'in-flight guard released');
   assert.match(h.status.textContent, /could not confirm/i);
-  assert.match(h.status.textContent, /425-595-7758/);
+  assert.match(h.status.textContent, /425-325-4152/);
   assert.match(h.status.className, /error/);
   assert.equal(h.requests.length, 1, 'no automatic retry');
   assert.equal(h.timers.size, 0, 'timeout cleared');

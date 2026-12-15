@@ -39,7 +39,7 @@ if(typeof document!=='undefined'){
         window.dataLayer=window.dataLayer||[];
         window.dataLayer.push({event:'seo_lead_accepted',tool:'lighting-planner',method:'callback-form'});
       }catch{
-        status.textContent='We could not confirm your request. Please call or text 425-595-7758. If you already tried sending, mention that so Louis can check for it.';
+        status.textContent='We could not confirm your request. Please call or text 425-325-4152. If you already tried sending, mention that so Louis can check for it.';
       }finally{sending=false;if(!submitted){button.disabled=false;button.textContent='Request a callback';}}
     });
   }
