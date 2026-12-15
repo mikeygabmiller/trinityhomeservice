@@ -50,7 +50,7 @@ first. A wrong claim on a live lead-generation page is worse than a slow turnaro
 - Owner-operated, Louis does the work himself
 - Licensed, bonded and insured
 - 5.0 on Google, 34 reviews as checked on 2026-09-24 — for **cleaning** work, not lighting; recheck the count before reusing it
-- Phone/text 425-595-7758, louis@trinityexteriorco.com
+- Phone/text 425-325-4152, louis@trinityexteriorco.com
 - Snohomish County plus surrounding towns
 - Holiday lighting: Trinity supplies commercial-grade LEDs, custom-cut, hung on
   clips (no nails or staples), mid-season repairs free, takedown and off-season
