@@ -2,7 +2,7 @@
    No raw URLs, personal identifiers, cookies, ad click IDs or network calls. */
 (function (root) {
   'use strict';
-  var routes = ['/', '/book/', '/roof-cleaning/', '/gutter-cleaning/', '/gutter-guards/', '/roof-and-gutter-cleaning/', '/areas/bothell/', '/areas/mill-creek/'];
+  var routes = ['/', '/book/', '/roof-cleaning/', '/gutter-cleaning/', '/gutter-guards/', '/roof-and-gutter-cleaning/', '/areas/bothell/', '/areas/mill-creek/', '/areas/lynnwood/', '/areas/woodinville/', '/areas/mukilteo/', '/areas/north-seattle/'];
   var channels = ['chatgpt_paid_hint','chatgpt_unpaid_hint','other_ai_referral_hint','google_paid_hint','google_referral_hint','bing_referral_hint','other_campaign_hint','unknown'];
   var key = 'trinity_cleaning_origin_v1';
   function route(path) {
