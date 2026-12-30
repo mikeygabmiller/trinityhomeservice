@@ -759,6 +759,22 @@ body {
   font-family: 'Inter', sans-serif;
   font-size: 14px;
 }
+.ranking-badges {
+  display: grid;
+  grid-template-columns: minmax(0, 240px);
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 18px auto 0;
+}
+.ranking-badges a { display: block; min-width: 0; }
+.ranking-badges img { display: block; width: 100%; height: auto; border: 0; }
+@media (min-width: 560px) {
+  .ranking-badges { grid-template-columns: repeat(2, minmax(0, 240px)); }
+}
+@media (min-width: 1120px) {
+  .ranking-badges { grid-template-columns: repeat(4, minmax(0, 240px)); }
+}
 
 .footer-logo {
   font-family: 'Inter', sans-serif;
@@ -1168,12 +1184,18 @@ body {
 <footer class="footer">
   <div class="footer-logo">Trinity Exterior Cleaning</div>
   <div class="footer-text">© 2026 Trinity Exterior Cleaning — Serving Washington</div>
-  <div style="margin-top: 18px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px;">
-    <a href="https://www.contractorsranked.com/window-cleaners/everett-wa" target="_blank" rel="noopener nofollow" style="display: inline-block; max-width: 100%;">
-      <img src="https://www.contractorsranked.com/api/badge/rank?business=d449ab0a-a6f8-4d70-9509-acbaa8289e45&amp;theme=light&amp;trade=window-cleaners" alt="Our ranking among Window cleaners in Everett, WA on ContractorsRanked" width="240" height="80" loading="lazy" style="border: 0; max-width: 100%; height: auto;" />
+  <div class="ranking-badges" aria-label="ContractorsRanked rankings">
+    <a href="https://www.contractorsranked.com/window-cleaners/everett-wa" target="_blank" rel="noopener nofollow">
+      <img src="https://www.contractorsranked.com/api/badge/rank?business=d449ab0a-a6f8-4d70-9509-acbaa8289e45&amp;theme=light&amp;trade=window-cleaners" alt="Our ranking among Window cleaners in Everett, WA on ContractorsRanked" width="240" height="80" loading="lazy" />
     </a>
-    <a href="https://www.contractorsranked.com/gutter-installers/everett-wa" target="_blank" rel="noopener nofollow" style="display: inline-block; max-width: 100%;">
-      <img src="https://www.contractorsranked.com/api/badge/rank?business=d449ab0a-a6f8-4d70-9509-acbaa8289e45&amp;theme=light&amp;trade=gutter-installers" alt="Our ranking among Gutter installers in Everett, WA on ContractorsRanked" width="240" height="80" loading="lazy" style="border: 0; max-width: 100%; height: auto;" />
+    <a href="https://www.contractorsranked.com/gutter-installers/everett-wa" target="_blank" rel="noopener nofollow">
+      <img src="https://www.contractorsranked.com/api/badge/rank?business=d449ab0a-a6f8-4d70-9509-acbaa8289e45&amp;theme=light&amp;trade=gutter-installers" alt="Our ranking among Gutter installers in Everett, WA on ContractorsRanked" width="240" height="80" loading="lazy" />
+    </a>
+    <a href="https://www.contractorsranked.com/pressure-washing/everett-wa" target="_blank" rel="noopener nofollow">
+      <img src="https://www.contractorsranked.com/api/badge/rank?business=d449ab0a-a6f8-4d70-9509-acbaa8289e45&amp;theme=light&amp;trade=pressure-washing" alt="Our ranking among Pressure washing companies in Everett, WA on ContractorsRanked" width="240" height="80" loading="lazy" />
+    </a>
+    <a href="https://www.contractorsranked.com/contractor/everett-wa/trinity-exterior-cleaning" target="_blank" rel="noopener nofollow">
+      <img src="https://www.contractorsranked.com/api/badge/rank?business=d449ab0a-a6f8-4d70-9509-acbaa8289e45&amp;theme=light&amp;trade=all" alt="Our ranking on ContractorsRanked" width="240" height="80" loading="lazy" />
     </a>
   </div>
 </footer>
